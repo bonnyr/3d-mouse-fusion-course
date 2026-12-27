@@ -8,7 +8,7 @@ A free course that teaches one Fusion modelling idea per lesson, by building the
 
 **The course is free, forever. It is not allowed to be sold or used commercially.** See [Licence and credits](LICENSE.md).
 
-> **Status:** Lessons 1 to 12 are ready. They build the up-stop washer, the switch trays, the hatch and the base. The lessons on working with an AI agent are drafts. Lessons 13 to 15, which finish the knob and get everything ready to print, follow later.
+> **Status:** Lessons 1 to 12 and the AI lessons, A1 to A6, are ready to read, and their videos are being added. Lessons 1 to 12 build the up-stop washer, the switch trays, the hatch and the base. Lessons 13 to 15, which finish the knob and get everything ready to print, follow later.
 
 ## Who it's for
 
@@ -21,8 +21,6 @@ Hobbyists who have tried parametric design at a basic level and want a real proj
 3. Finish each lesson with its flex test. Change a size, check the part rebuilds, then set it back.
 
 ## Lessons
-
-Video playlist: link to come.
 
 ### Module 1: Foundations
 
@@ -48,21 +46,21 @@ Video playlist: link to come.
 | 8 | [A loft between two outlines](lessons/08.md) | Base shell | [Watch](https://youtu.be/osCQ2bdNy9Q) |
 | 9 | [Revolved sections](lessons/09.md) | Base opening and funnel | [Watch](https://youtu.be/_1viBvIwBBE) |
 | 10 | [One plan, features at many heights](lessons/10.md) | Sensor board pocket and centre post | [Watch](https://youtu.be/c-XtllTt7jQ) |
-| 11 | [Building onto a curved shell](lessons/11.md) | Bayonet ring, electronics pocket, USB port | To come |
-| 12 | [Switch boxes, chamfers and fillets](lessons/12.md) | Side switch boxes and button holes | To come |
+| 11 | [Building onto a curved shell](lessons/11.md) | Bayonet ring, electronics pocket, USB port | Coming soon |
+| 12 | [Switch boxes, chamfers and fillets](lessons/12.md) | Side switch boxes and button holes | Coming soon |
 
-### Working with an AI agent (draft, not yet approved)
+### Working with an AI agent
 
 These show how an AI agent can build the same model. Take them after Lessons 1 to 12, because you need to know what a good model looks like before you can judge one an agent made.
 
 | # | Lesson | What it covers | Video |
 |---|---|---|---|
-| A1 | [Why good models suit an agent](lessons/a1.md) | Three habits that let an agent work on your model, written down as rules and a skill | To come |
-| A2 | [Four ways to work with an agent](lessons/a2.md) | Parameters only, a script, a connector or code CAD, and which to try first | To come |
-| A3 | [From lesson to script](lessons/a3.md) | Reading a Fusion script step by step, and judging whether it will last | To come |
-| A4 | [Describing a part to an agent](lessons/a4.md) | A one-page brief, in six parts | To come |
-| A5 | [Checking an agent's model](lessons/a5.md) | Six checks, and how to report a fault | To come |
-| A6 | [Modelling by intent](lessons/a6.md) | Saying what a part must do, and letting the sizes follow | To come |
+| A1 | [Why good models suit an agent](lessons/a1.md) | Three habits that let an agent work on your model, written down as rules and a skill | Coming soon |
+| A2 | [Four ways to work with an agent](lessons/a2.md) | Parameters only, a script, a connector or code CAD, and which to try first | Coming soon |
+| A3 | [From lesson to script](lessons/a3.md) | Reading a Fusion script step by step, and judging whether it will last | Coming soon |
+| A4 | [Describing a part to an agent](lessons/a4.md) | A one-page brief, in six parts | Coming soon |
+| A5 | [Checking an agent's model](lessons/a5.md) | Six checks, and how to report a fault | Coming soon |
+| A6 | [Modelling by intent](lessons/a6.md) | Saying what a part must do, and letting the sizes follow | Coming soon |
 
 ### Module 4: Compliant parts and the finish (later)
 
@@ -77,7 +75,7 @@ These show how an AI agent can build the same model. Take them after Lessons 1 t
 - [Parameter sheet](parameters/README.md): every named size in the course, with a CSV to import.
 - [Fusion files](fusion/README.md): the model at the end of each lesson, and the complete model.
 - [Example scripts](scripts/README.md): the scripts used in Lessons A3 and A5, and the CadQuery washer from A2.
-- [Rules file and Fusion skill](skill/README.md): for your own agent, used in Lesson A1.
+- [Rules file and Fusion skill](skill/README.md): for your own agent, used in Lessons A1 and A4.
 - [Parts list](PARTS.md): the bought parts the printed model has to fit.
 - [Sensor board](hardware/sensor-board/README.md): schematic, layout and parts for the custom board.
 - [Licence and credits](LICENSE.md): what you can reuse, and how.

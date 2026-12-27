@@ -1,7 +1,5 @@
 # Example scripts
 
-> **Draft: not yet approved.** These go with Lessons A1 to A5, which are waiting for review.
-
 | File | What it does | Used in |
 |---|---|---|
 | [washer.py](washer.py) | Builds the up-stop washer from Lessons 2 and 3 in a new component. It stops if that component is already there | [Lesson A3](../lessons/a3.md) |

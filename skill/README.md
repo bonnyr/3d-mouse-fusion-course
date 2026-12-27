@@ -1,7 +1,5 @@
 # Rules file and Fusion skill
 
-> **Draft: not yet approved.** These go with Lesson A1, which is waiting for review.
-
 | File | What it is |
 |---|---|
 | [rules.md](rules.md) | A short example of rules that are always true for you. Copy it into your agent's own rules file or project instructions, and change it to suit you |
