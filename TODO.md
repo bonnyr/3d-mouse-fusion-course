@@ -6,7 +6,7 @@
 - [ ] The playlist: replace "link to come" in the README.
 - [ ] AI lessons: A1 to A6, the scripts, and the rules file and skill here are the versions of 27 December, none of them approved yet. After approval, link the videos and remove the draft notes from the lesson pages, scripts/README.md, skill/README.md and README.md. If they aren't approved in time, take them out for now.
 - [ ] Decide whether Lesson A6, the rules file and the skill go out in this release. If not, take out lessons/a6.md, its README row, its link and closing line in A5, and its mention in A1. Lesson A1 needs the rules file and skill, so those stay with A1.
-- [ ] Lesson A6: add its picture (the washer and plate from the side, at 4 and at 8 degrees) from the video, and check the video for account names and log-in screens. A1 v3, A2 v3, A3 v2, A4 v3 and A5 v2 are clean, sampled every 5 seconds.
+- [ ] Check any new cut of an AI lesson for account names and log-in screens. A1 v3, A2 v3, A3 v2, A4 v3, A5 v2 and A6 v1 are clean, sampled every 5 seconds.
 - [ ] Update the status line in the README.
 - [ ] Make the repo public.
 - [ ] Open the README signed out, and try the lesson, video and file links.
