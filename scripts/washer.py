@@ -3,7 +3,7 @@
 import adsk.core, adsk.fusion, math, traceback
 
 PARAMETERS = [   # name, value, unit, job
-    ('plateH', '5 mm', 'mm', 'Top of the spring plate'),
+    ('plateH', '5 mm', 'mm', 'Spring plate thickness'),
     ('hubOD', '15 mm', 'mm', 'Diameter of the fixed centre hub'),
     ('boltD', '3.3 mm', 'mm', 'Clearance hole for the screw'),
     ('upStopGap', '2 mm', 'mm', 'Washer rim above the plate top: the pull travel'),
