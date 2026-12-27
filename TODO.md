@@ -13,7 +13,6 @@
 
 - One photo of the finished mouse, for the README.
 - Final video links for each lesson (each page says "link to come").
-- The Fusion files for fusion/: one per lesson, plus the complete model. Remove "not here yet" and "coming" once they are in.
 - STLs, exported from the course model. The STLs in the project folder come from the working design, so they were left out.
 - The stack-up drawing and one render per finished part.
 - A test import of parameters/course-parameters.csv into a new Fusion design. The numbers were checked for order and values by script, not in Fusion.

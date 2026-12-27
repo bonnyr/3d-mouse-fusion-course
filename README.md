@@ -71,7 +71,7 @@ These show how an AI agent can build the same model. Take them after Lessons 1 t
 ## What else is here
 
 - [Parameter sheet](parameters/README.md): every named size in the course, with a CSV to import.
-- [Fusion files](fusion/README.md): the model at the end of each lesson (coming).
+- [Fusion files](fusion/README.md): the model at the end of each lesson, and the complete model.
 - [Parts list](PARTS.md): the bought parts the printed model has to fit.
 - [Sensor board](hardware/sensor-board/README.md): schematic, layout and parts for the custom board.
 - [Licence and credits](LICENSE.md): what you can reuse, and how.
