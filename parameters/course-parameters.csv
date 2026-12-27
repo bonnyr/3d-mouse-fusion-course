@@ -1,0 +1,120 @@
+Name,Unit,Expression,Value,Comments,Favorite
+baseHeight,mm,25,25 mm,Base underside to base top,false
+funnelFloorZ,mm,17,17 mm,Top of the sensor floor,false
+generalClearance,mm,0.2,0.2 mm,Default fit clearance,false
+sensorChipHeight,mm,1,1 mm,Sensor height above its board,false
+sensorTopZ,mm,funnelFloorZ - generalClearance + sensorChipHeight,17.8 mm,Top of the sensors,false
+airGap,mm,5,5 mm,Magnet face to sensor top,false
+rimGap,mm,2.6,2.6 mm,"Knob rim to base top, sets how far the knob can tilt",false
+plateH,mm,5,5 mm,Spring plate thickness,false
+seamZ,mm,1.5,1.5 mm,Where the lid rim starts on the knob body,false
+lidBandR,mm,24.8,24.8 mm,Knob body radius under the lid rim,false
+skirtRBot,mm,30,30 mm,Knob outer radius (60 across),false
+rimBand,mm,2.5,2.5 mm,Straight band at the bottom of the skirt,false
+skirtHeight,mm,(plateH - seamZ) + (skirtRBot - lidBandR) + rimBand,11.2 mm,"Plate top to rim, with a 45 degree flare",false
+hubSeatZ,mm,baseHeight + rimGap + skirtHeight - plateH,33.8 mm,"Top of the centre post, where the knob hub sits",false
+poleLen,mm,hubSeatZ + plateH - sensorTopZ - airGap,16 mm,Magnet pole length below the plate,false
+hubOD,mm,15,15 mm,Diameter of the fixed centre hub,false
+boltD,mm,3.3,3.3 mm,Clearance hole for the screw,false
+upStopGap,mm,2,2 mm,Washer rim above the plate top: the pull travel,false
+upStopT,mm,1.2,1.2 mm,Washer rim thickness,false
+upStopR,mm,21,21 mm,Washer rim radius,false
+cboreD,mm,6.4,6.4 mm,"Hex pocket in the hub, across flats",false
+cboreDepth,mm,2.2,2.2 mm,Hex pocket depth,false
+washerPinD,mm,3.5,3.5 mm,Pin diameter,false
+washerPinEngage,mm,3.5,3.5 mm,How far the pin reaches below the plate top,false
+sensorPCD,mm,40,40 mm,"Circle the sensors, magnets and pins sit on",false
+poleCount,,3,3,"Number of poles, pins and magnet stacks",false
+magnetD,mm,6,6 mm,Magnet disc diameter,false
+magnetT,mm,2,2 mm,Magnet disc thickness,false
+magnetsPerPole,,2,2,Discs stacked in each pole,false
+trayX0,mm,24.5,24.5 mm,"Inner end of the tray, from the centre of the base",false
+trayZ0,mm,4.5,4.5 mm,Tray bottom above the base underside,false
+trayL,mm,7.1,7.1 mm,Tray length,false
+trayHalfW,mm,4.4,4.4 mm,Half the tray width,false
+flangeIn,mm,1,1 mm,Flange overhang at the inner end,false
+flangeOut,mm,0.4,0.4 mm,"Flange overhang at the outer end, kept small to clear the hatch rim",false
+switchBackX,mm,3.7,3.7 mm,"Back face of the switch, from the inner end",false
+switchW,mm,6,6 mm,Switch body width,false
+guideClr,mm,0.1,0.1 mm,Clearance each side of the switch,false
+ribT,mm,1.6,1.6 mm,Rib thickness,false
+ribHalfW,mm,1.6,1.6 mm,Half the rib width,false
+wireHoleW,mm,4,4 mm,"Wire hole width, for two sleeved wires",false
+hookT,mm,0.8,0.8 mm,Hook beam thickness,false
+hookX0,mm,0.5,0.5 mm,Hook beam start,false
+hookX1,mm,switchBackX - 0.2 mm,3.5 mm,Hook beam end,false
+snapSlot,mm,0.6,0.6 mm,Slot that frees the hook beam,false
+slotRoot,mm,0.3,0.3 mm,Slot floor thickness,false
+flangeH,mm,2,2 mm,Flange height,false
+deckH,mm,5,5 mm,Deck height: the switch sits centred on the button,false
+guideH,mm,5.5,5.5 mm,Guide height above the deck,false
+ribH,mm,6,6 mm,Rib height above the deck,false
+boxFloorT,mm,1.5,1.5 mm,Thickness of the box floor the hook catches on,false
+snapGap,mm,0.25,0.25 mm,Gap above the floor: a little play so the tray always seats,false
+snapBump,mm,0.6,0.6 mm,How far the bump reaches past the tray side,false
+hookCatchZ,mm,trayZ0 + flangeH + boxFloorT + snapGap,8.25 mm,Height of the bump's flat face above the base underside,false
+baseWallThickness,mm,1.5,1.5 mm,Wall and plate thickness used across the base,false
+hatchR,mm,33,33 mm,Radius of the opening in the base,false
+hatchClr,mm,0.2,0.2 mm,"Sideways clearance, hatch to opening",false
+hatchRingW,mm,1.5,1.5 mm,Ring wall thickness,false
+hatchRingTopZ,mm,4,4 mm,Ring top above the plate underside,false
+hatchLugDepth,mm,1,1 mm,How far a lug reaches past the opening,false
+hatchLugH,mm,1.6,1.6 mm,Lug height,false
+hatchLugClr,mm,0.4,0.4 mm,Vertical clearance above and below a lug: two layers at 0.2,false
+hatchLugArc,deg,14,14 deg,Lug width as an angle,false
+hatchLugAngle,deg,30,30 deg,Where the first lug sits when locked,false
+hatchGripL,mm,28,28 mm,Coin slot length,false
+hatchGripW,mm,2.4,2.4 mm,Coin slot width,false
+hatchGripD,mm,1,1 mm,Coin slot depth,false
+baseOuterSideLength,mm,76.6,76.6 mm,Footprint: side of the rounded square on the desk,false
+baseFilletRadius,mm,10,10 mm,Footprint corner radius,false
+baseTopSideLength,mm,56.5,56.5 mm,"Side of the top outline",false
+baseTopFilletRadius,mm,5,5 mm,Top corner radius,false
+tiltLandW,mm,1.45,1.45 mm,Width of the flat landing edge inside the top,false
+baseOpeningDia,mm,baseTopSideLength - 2 * tiltLandW,53.6 mm,"The opening, one landing edge smaller on each side",false
+funnelHalfAngle,deg,33,33 deg,Funnel wall angle from vertical,false
+funnelFloorThickness,mm,3,3 mm,Sensor floor thickness,false
+pcbDia,mm,45,45 mm,Sensor board diameter,false
+pcbThickness,mm,1.6,1.6 mm,Board thickness,false
+pcbSeatZ,mm,funnelFloorZ - pcbThickness - generalClearance,15.2 mm,"Pocket bottom, where the board rests",false
+pcbKeyAngle,deg,30,30 deg,Where the notch is on the board,false
+pcbKeyD,mm,2.6,2.6 mm,Key pin diameter,false
+pcbKeyDepth,mm,1,1 mm,Notch depth into the board edge,false
+pcbKeyClr,mm,0.2,0.2 mm,Clearance in the notch,false
+postD,mm,11,11 mm,Centre post diameter,false
+hubDrop,mm,3,3 mm,How far the hub hangs below the spring plate,false
+postTopZ,mm,hubSeatZ - hubDrop,30.8 mm,"Post shoulder, where the hub sits",false
+postKeyW,mm,6.5,6.5 mm,Bar key width,false
+postKeyH,mm,4,4 mm,Bar key height,false
+keyBoreD,mm,4.1,4.1 mm,Bore through the key for the insert and the iron,false
+insertTopD,mm,3.09,3.09 mm,"Insert hole, top",false
+insertBotD,mm,2.29,2.29 mm,"Insert hole, bottom",false
+insertLen,mm,4,4 mm,Insert length,false
+insertRecess,mm,0.3,0.3 mm,Insert sits this far below the shoulder,false
+postPilotD,mm,2.7,2.7 mm,Pilot hole below the insert for the screw tip,false
+postPilotDepth,mm,8,8 mm,Total hole depth below the shoulder,false
+mcuPocketW,mm,24,24 mm,Pocket inside width: the 17.8 mm board plus room,false
+mcuPocketY0,mm,8,8 mm,"Pocket inner end, towards the centre",false
+mcuPocketY1,mm,32,32 mm,"Pocket back end, where the USB socket faces the wall",false
+mcuCeilZ,mm,funnelFloorZ - funnelFloorThickness - 0.5 mm,13.5 mm,"Pocket ceiling, just under the sensor floor",false
+usbW,mm,11,11 mm,Port width,false
+usbH,mm,4.4,4.4 mm,Port height,false
+usbZ0,mm,6.15,6.15 mm,"Port bottom, from where the board's socket sits",false
+usbRecessW,mm,12.75,12.75 mm,"Outside recess width, for the plug's moulding",false
+usbRecessH,mm,7.5,7.5 mm,Outside recess height,false
+hatchCollarW,mm,2.5,2.5 mm,Collar block width outside the opening,false
+hatchCollarH,mm,6,6 mm,Collar block top above the underside,false
+hatchTwist,deg,25,25 deg,Twist from entry to locked,false
+hatchBlockMargin,deg,7,7 deg,Extra block length past each end of the channel,false
+btnBoxX0,mm,24,24 mm,"Box inner wall, from the centre",false
+btnBoxHalfY,mm,6.75,6.75 mm,Half the box's inside width,false
+btnBoxZ0,mm,8,8 mm,Box floor top,false
+btnBoxZ1,mm,18,18 mm,Box ceiling,false
+btnBoxChamfer,mm,3.25,3.25 mm,45 degree fillers along the ceiling edges,false
+btnZ,mm,12.5,12.5 mm,Button centre height,false
+btnPillW,mm,10.6,10.6 mm,Button width,false
+btnPillH,mm,7.5,7.5 mm,Button height,false
+btnPillR,mm,1,1 mm,Button corner radius,false
+btnPillClr,mm,0.2,0.2 mm,Clearance round the button in its hole,false
+btnFloorOpenX1,mm,31.8,31.8 mm,Outer end of the floor opening the tray plugs,false
+btnFloorOpenHalfY,mm,4.6,4.6 mm,Half the floor opening's width,false
