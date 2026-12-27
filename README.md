@@ -8,7 +8,10 @@ A free course that teaches one Fusion modelling idea per lesson, by building the
 
 **The course is free, forever. It is not allowed to be sold or used commercially.** See [Licence and credits](LICENSE.md).
 
-> **Status:** Lessons 1 to 12 and the AI lessons, A1 to A6, are ready to read, and their videos are being added. Lessons 1 to 12 build the up-stop washer, the switch trays, the hatch and the base. Lessons 13 to 15, which finish the knob and get everything ready to print, follow later.
+> **More is coming.** All the written lessons listed below are ready, except Lessons 13 to 15.
+>
+> - **Videos:** Lessons 1 to 10 are on YouTube. The videos for Lessons 11, 12 and A1 to A6 are coming soon.
+> - **Lessons:** Lessons 1 to 12 build the up-stop washer, the switch trays, the hatch and the base. Lessons 13 to 15, on the flexible parts and getting everything ready to print, come later.
 
 ## Who it's for
 
@@ -62,7 +65,7 @@ These show how an AI agent can build the same model. Take them after Lessons 1 t
 | A5 | [Checking an agent's model](lessons/a5.md) | Six checks, and how to report a fault | Coming soon |
 | A6 | [Modelling by intent](lessons/a6.md) | Saying what a part must do, and letting the sizes follow | Coming soon |
 
-### Module 4: Compliant parts and the finish (later)
+### Module 4: Compliant parts and the finish (coming later)
 
 | # | Lesson |
 |---|---|
