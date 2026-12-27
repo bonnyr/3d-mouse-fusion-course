@@ -4,7 +4,7 @@
 
 | What | Terms |
 |---|---|
-| Lesson text, parameter sheet, parts list, sensor board design, example scripts and any model files (Fusion, STL, STEP) in this repo | [CC BY-NC 4.0](LICENSE-CC-BY-NC-4.0.txt): use, change and share them for non-commercial purposes, with credit |
+| Lesson text, parameter sheet, parts list, sensor board design, example scripts, rules file, Fusion skill and any model files (Fusion, STL, STEP) in this repo | [CC BY-NC 4.0](LICENSE-CC-BY-NC-4.0.txt): use, change and share them for non-commercial purposes, with credit |
 | Lesson videos and their narration | Free to watch and share for non-commercial use, with credit |
 | Screenshots and recordings of Fusion, here and in the videos | Not covered by the licence above. They remain Autodesk's, and [its rules](https://www.autodesk.com/company/legal-notices-trademarks/intellectual-property/copyright) apply |
 

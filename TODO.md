@@ -4,10 +4,9 @@
 
 - [ ] Videos for Lessons 11 and 12: upload them, then replace "link to come" in lessons/11.md and 12.md and "To come" in the README.
 - [ ] The playlist: replace "link to come" in the README.
-- [ ] AI lessons: A1, A3, A4 and A5 are being changed after review, so lessons/a1.md, a3.md, a4.md and a5.md here are out of date. Replace them, and the scripts if they change. Then link the videos and remove the draft notes from the lesson pages, scripts/README.md and README.md. If they aren't approved in time, take them out for now.
-- [ ] Lesson A2's video needs a new cut with the line about our own add-in (way 3). The page has it already.
-- [ ] Decide whether Lesson A6, "Modelling by intent", goes out in this release. It comes with an example rules file and a Fusion skill. If yes, add it to the README table and mention the new files in LICENSE.md.
-- [ ] Check the AI lesson videos for account names and log-in screens. A1 to A5 first cuts and the A1 and A2 recuts are clean, sampled every 5 seconds. Check each new cut.
+- [ ] AI lessons: A1 to A6, the scripts, and the rules file and skill here are the versions of 27 December, none of them approved yet. After approval, link the videos and remove the draft notes from the lesson pages, scripts/README.md, skill/README.md and README.md. If they aren't approved in time, take them out for now.
+- [ ] Decide whether Lesson A6, the rules file and the skill go out in this release. If not, take out lessons/a6.md, its README row, its link and closing line in A5, and its mention in A1. Lesson A1 needs the rules file and skill, so those stay with A1.
+- [ ] Lesson A6: add its picture (the washer and plate from the side, at 4 and at 8 degrees) from the video, and check the video for account names and log-in screens. A1 v3, A2 v3, A3 v2, A4 v3 and A5 v2 are clean, sampled every 5 seconds.
 - [ ] Update the status line in the README.
 - [ ] Make the repo public.
 - [ ] Open the README signed out, and try the lesson, video and file links.
@@ -22,4 +21,5 @@
 - The stack-up drawing and one render per finished part.
 - Lesson 4: a picture that shows the switch itself and labels more of the tray.
 - Lesson 12: a picture with the tray, switch and button in the box.
+- Keep skill/fusion-modelling/scripts/check.py the same as scripts/check.py.
 - Lessons 13 to 15, A7 and A8, and the firmware.

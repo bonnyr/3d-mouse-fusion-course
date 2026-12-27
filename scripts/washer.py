@@ -2,6 +2,7 @@
 # Run it from Utilities > Scripts and Add-Ins. It adds one component and leaves everything else alone.
 import adsk.core, adsk.fusion, math, traceback
 
+PART = 'Up-stop washer (script)'
 PARAMETERS = [   # name, value, unit, job
     ('plateH', '5 mm', 'mm', 'Spring plate thickness'),
     ('hubOD', '15 mm', 'mm', 'Diameter of the fixed centre hub'),
@@ -54,6 +55,11 @@ def run(context):
     try:
         design = adsk.fusion.Design.cast(app.activeProduct)
 
+        # Run twice? Stop, instead of making a second washer or deleting the first one.
+        if any(o.component.name == PART for o in design.rootComponent.occurrences):
+            app.userInterface.messageBox(f'{PART} is already here. Rename or delete it, then run this again.')
+            return
+
         # Lesson 1: every size is a named parameter. One that exists already is left as it is.
         user = design.userParameters
         for name, value, unit, job in PARAMETERS:
@@ -64,7 +70,7 @@ def run(context):
         # Lesson 1: one component per part.
         place = design.rootComponent.occurrences.addNewComponent(adsk.core.Matrix3D.create())
         part = place.component
-        part.name = 'Up-stop washer (script)'
+        part.name = PART
 
         # Lesson 2: half the cross-section, on the plane you see from the front.
         s = part.sketches.add(part.xZConstructionPlane)
