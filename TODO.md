@@ -17,7 +17,7 @@
 - STLs, exported from the course model. The STLs in the project folder come from the working design, so they were left out.
 - The stack-up drawing and one render per finished part.
 - A test import of parameters/course-parameters.csv into a new Fusion design. The numbers were checked for order and values by script, not in Fusion.
-- Check the videos for Autodesk logos and start-up or log-in screens, which its rules exclude.
+- Lessons 1 to 12 were checked for account names and start-up or log-in screens by sampling frames every few seconds, and none were found. Do the same for A1 to A5.
 - Re-export the lesson pages if the course doc changes. This copy is from 27 December 2026 (Sydney time).
 - When the firmware is added: take the 3Dconnexion USB ID out of the published copy, and use the firmware notice from the forum post doc.
 
