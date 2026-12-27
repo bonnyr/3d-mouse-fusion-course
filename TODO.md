@@ -5,6 +5,7 @@
 - [ ] Videos for Lessons 11 and 12: upload them, then replace "link to come" in lessons/11.md and 12.md and "To come" in the README.
 - [ ] The playlist: replace "link to come" in the README.
 - [ ] AI lessons: A1, A3, A4 and A5 are being changed after review, so lessons/a1.md, a3.md, a4.md and a5.md here are out of date. Replace them, and the scripts if they change. Then link the videos and remove the draft notes from the lesson pages, scripts/README.md and README.md. If they aren't approved in time, take them out for now.
+- [ ] Lesson A2's video needs a new cut with the line about our own add-in (way 3). The page has it already.
 - [ ] Decide whether Lesson A6, "Modelling by intent", goes out in this release. It comes with an example rules file and a Fusion skill. If yes, add it to the README table and mention the new files in LICENSE.md.
 - [ ] Check the AI lesson videos for account names and log-in screens. A1 to A5 first cuts and the A1 and A2 recuts are clean, sampled every 5 seconds. Check each new cut.
 - [ ] Update the status line in the README.
