@@ -3,9 +3,8 @@
 ## First release: Lessons 1 to 12 and A1 to A5, together
 
 - [x] Lessons 1 to 12 approved, and the pages, pictures and video lengths here refreshed from the approved versions (27 December, Sydney time).
-- [ ] Lessons A1 to A5 written, and their videos made and approved. Add their pages to lessons/ and link them in the README.
-- [ ] A3 has two table rows that lean on Lessons 13 and 14 (splines, fit and motion), which come later. Hold those rows back or make them stand alone. The motion checks in A5 have the same problem.
-- [ ] README: remove "being made" from the A lessons and update the status line.
+- [ ] Lessons A1 to A5: pages, scripts and videos are made (27 December). Waiting for approval. Then remove the draft notes from lessons/a1.md to a5.md, scripts/README.md and README.md.
+- [ ] README: update the status line.
 
 **Later:** Lessons 13 to 15. The outline also has A6 to A8, which are not in the first release.
 
@@ -24,6 +23,7 @@
 
 37 of 38 are in, plus one extra in Lesson 4. Still to make:
 
+- [ ] Lesson A2: the Scripts and Add-Ins dialog with the script selected. The page has no picture there for now.
 - [ ] Lesson 1, slot 3: Model Parameters with a sketch dimension's expression changed from 3 to slotW.
 
 These are in, but show less than the lesson plan asked for:

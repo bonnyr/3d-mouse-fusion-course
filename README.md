@@ -6,7 +6,7 @@ A free course that teaches one Fusion modelling idea per lesson, by building the
 
 **The course is free, forever. It is not allowed to be sold or used commercially.** See [Licence and credits](LICENSE.md).
 
-> **Status: in progress.** The first release will be Lessons 1 to 12, which are written, and five lessons on working with an AI agent, A1 to A5. Lessons 13 to 15 follow later.
+> **Status: in progress.** The first release will be Lessons 1 to 12, which are written, and five lessons on working with an AI agent, A1 to A5, which are drafts waiting for review. Lessons 13 to 15 follow later.
 
 ## Who it's for
 
@@ -48,17 +48,17 @@ Hobbyists who have tried parametric design at a basic level and want a real proj
 | 11 | [Building onto a curved shell](lessons/11.md) | Bayonet ring, electronics pocket, USB port |
 | 12 | [Switch boxes, chamfers and fillets](lessons/12.md) | Side switch boxes and button holes |
 
-### Working with an AI agent (being made)
+### Working with an AI agent (draft, not yet approved)
 
 These show how an AI agent can build the same model. Take them after Lessons 1 to 12, because you need to know what a good model looks like before you can judge one an agent made.
 
 | # | Lesson | What it covers |
 |---|---|---|
-| A1 | Why good modelling practice is good automation practice | Parameters, constrained sketches and named features, and why agents need them too |
-| A2 | Four ways to work with an agent | Timeline quality, setup effort and control compared |
-| A3 | From lesson concept to API | What to ask for and what to check, for each idea in the course |
-| A4 | Describing a part so an agent can build it | Sizes and their jobs, construction style, and what may change |
-| A5 | Checking an agent's model like a modeller | Bodies, constraints, parameters, flex tests and motion |
+| A1 | [Why good models suit an agent](lessons/a1.md) | Why parameters, black sketches and named features matter to an agent too |
+| A2 | [Four ways to work with an agent](lessons/a2.md) | Parameters only, a script, a connector or code CAD, and which to try first |
+| A3 | [From lesson to script](lessons/a3.md) | Reading a Fusion script and recognising each step |
+| A4 | [Describing a part to an agent](lessons/a4.md) | A one-page brief, in six parts |
+| A5 | [Checking an agent's model](lessons/a5.md) | Six checks, and how to report a fault |
 
 ### Module 4: Compliant parts and the finish (later)
 
@@ -72,6 +72,7 @@ These show how an AI agent can build the same model. Take them after Lessons 1 t
 
 - [Parameter sheet](parameters/README.md): every named size in the course, with a CSV to import.
 - [Fusion files](fusion/README.md): the model at the end of each lesson, and the complete model.
+- [Example scripts](scripts/README.md): the scripts used in Lessons A3 and A5, and the CadQuery washer from A2.
 - [Parts list](PARTS.md): the bought parts the printed model has to fit.
 - [Sensor board](hardware/sensor-board/README.md): schematic, layout and parts for the custom board.
 - [Licence and credits](LICENSE.md): what you can reuse, and how.
