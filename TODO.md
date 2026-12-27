@@ -1,32 +1,24 @@
-# Before publishing (delete this file first)
+# Before going public (delete this file first)
 
-## First release: Lessons 1 to 12 and A1 to A5, together
+## Blocks going public
 
-- [x] Lessons 1 to 12 approved, and the pages, pictures and video lengths here refreshed from the approved versions (27 December, Sydney time).
-- [ ] Lessons A1 to A5: pages, scripts and videos are made (27 December). Waiting for approval. Then remove the draft notes from lessons/a1.md to a5.md, scripts/README.md and README.md.
-- [ ] README: update the status line.
+- [ ] Videos for Lessons 11 and 12: upload them, then replace "link to come" in lessons/11.md and 12.md and "To come" in the README.
+- [ ] The playlist: replace "link to come" in the README.
+- [ ] AI lessons: A1, A3, A4 and A5 are being changed after review, so lessons/a1.md, a3.md, a4.md and a5.md here are out of date. Replace them, and the scripts if they change. Then link the videos and remove the draft notes from the lesson pages, scripts/README.md and README.md. If they aren't approved in time, take them out for now.
+- [ ] Decide whether Lesson A6, "Modelling by intent", goes out in this release. It comes with an example rules file and a Fusion skill. If yes, add it to the README table and mention the new files in LICENSE.md.
+- [ ] Check the AI lesson videos for account names and log-in screens. A1 to A5 first cuts and the A1 and A2 recuts are clean, sampled every 5 seconds. Check each new cut.
+- [ ] Update the status line in the README.
+- [ ] Make the repo public.
+- [ ] Open the README signed out, and try the lesson, video and file links.
 
-**Later:** Lessons 13 to 15. The outline also has A6 to A8, which are not in the first release.
+## Can wait until after
 
-## Still to make
-
-- One photo of the finished mouse, for the README.
-- Video links for Lessons 11 and 12, A1 to A5 and the playlist. Lessons 1 to 10 are linked.
-- STLs, exported from the course model. The STLs in the project folder come from the working design, so they were left out.
-- The stack-up drawing and one render per finished part.
+- One photo of the finished mouse, for the README. The banner is a render.
+- Lesson 1: a picture of Model Parameters with a sketch dimension changed from 3 to slotW. The page reads fine without it.
+- Lesson A2: a picture of the Scripts and Add-Ins dialog with the script selected.
 - A test import of parameters/course-parameters.csv into a new Fusion design. The numbers were checked for order and values by script, not in Fusion.
-- Lessons 1 to 12 were checked for account names and start-up or log-in screens by sampling frames every few seconds, and none were found. Do the same for A1 to A5.
-- Re-export the lesson pages if the course doc changes. This copy is from 27 December 2026 (Sydney time).
-- When the firmware is added: take the 3Dconnexion USB ID out of the published copy, and use the firmware notice from the forum post doc.
-
-## Pictures
-
-37 of 38 are in, plus one extra in Lesson 4. Still to make:
-
-- [ ] Lesson A2: the Scripts and Add-Ins dialog with the script selected. The page has no picture there for now.
-- [ ] Lesson 1, slot 3: Model Parameters with a sketch dimension's expression changed from 3 to slotW.
-
-These are in, but show less than the lesson plan asked for:
-
-- [ ] Lesson 4, slot 1: the switch itself isn't shown, and only two parts of the tray are labelled.
-- [ ] Lesson 12, slot 1: the tray, switch and button aren't in the box.
+- STL files, exported from the course model.
+- The stack-up drawing and one render per finished part.
+- Lesson 4: a picture that shows the switch itself and labels more of the tray.
+- Lesson 12: a picture with the tray, switch and button in the box.
+- Lessons 13 to 15, A7 and A8, and the firmware.
