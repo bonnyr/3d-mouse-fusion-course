@@ -11,7 +11,7 @@
 ## Still to make
 
 - One photo of the finished mouse, for the README.
-- Final video links for each lesson (each page says "link to come").
+- Video links for Lessons 11 and 12, A1 to A5 and the playlist. Lessons 1 to 10 are linked.
 - STLs, exported from the course model. The STLs in the project folder come from the working design, so they were left out.
 - The stack-up drawing and one render per finished part.
 - A test import of parameters/course-parameters.csv into a new Fusion design. The numbers were checked for order and values by script, not in Fusion.
