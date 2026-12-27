@@ -15,7 +15,7 @@ To give credit, write "Model a 3D Mouse in Fusion" and link to this repo.
 - Autodesk screen shots reprinted courtesy of Autodesk, Inc.
 - Autodesk and Fusion are registered trademarks or trademarks of Autodesk, Inc., and/or its subsidiaries and/or affiliates in the USA and/or other countries.
 - SpaceMouse is a trademark of 3Dconnexion.
-- Narration made with [F5-TTS](https://github.com/SWivid/F5-TTS), whose pre-trained models are licensed for non-commercial use (CC BY-NC).
+- Narration made with [Chatterbox](https://github.com/resemble-ai/chatterbox) by Resemble AI, under the MIT licence.
 
 This is a personal project. It is not made, sponsored or endorsed by Autodesk or 3Dconnexion.
 
